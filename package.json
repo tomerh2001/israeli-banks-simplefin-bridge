@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@codedependant/semantic-release-docker": "^8.0.0",
-    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/github": "^12.0.2",
     "@semantic-release/release-notes-generator": "^14.1.0",
     "@types/node": "^26.0.0",
