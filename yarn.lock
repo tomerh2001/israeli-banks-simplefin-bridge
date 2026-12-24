@@ -4546,10 +4546,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.10.7":
-  version: 4.13.28
-  resolution: "hono@npm:4.13.28"
-  checksum: 10c0/68211bb7f50b5a1c6c168ffdcd82dfd30720b8c442fd1cc303c3adb35918e08f358abf0ceef7c29f1d3e71f61afd8677b61fbcaae8f8f49b4e38f17be55c0ca0
+"hono@npm:^5.0.0":
+  version: 5.0.5
+  resolution: "hono@npm:5.0.5"
+  checksum: 10c0/fb0694886f21b26da5a7c1a1a84adaa4690e261cad65fae7f879c227d0bfa00d3addb58787169fa3391017c487a303d35f839919de142f1f1721f4a82227f24f
   languageName: node
   linkType: hard
 
@@ -4999,7 +4999,7 @@ __metadata:
     "@semantic-release/release-notes-generator": "npm:^15.0.0"
     "@types/node": "npm:^26.0.0"
     cronstrue: "npm:^3.9.0"
-    hono: "npm:^4.10.7"
+    hono: "npm:^5.0.0"
     israeli-bank-scrapers: "npm:6.13.3"
     moment-timezone: "npm:^0.6.0"
     node-cron: "npm:^4.2.1"
