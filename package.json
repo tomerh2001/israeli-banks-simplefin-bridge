@@ -37,7 +37,7 @@
     "@codedependant/semantic-release-docker": "^8.0.0",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/github": "^13.0.0",
-    "@semantic-release/release-notes-generator": "^14.1.0",
+    "@semantic-release/release-notes-generator": "^15.0.0",
     "@types/node": "^26.0.0",
     "semantic-release": "^26.0.0",
     "tsx": "^4.21.0",
