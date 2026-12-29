@@ -6363,9 +6363,9 @@ __metadata:
   linkType: hard
 
 "node-cron@npm:^4.2.1":
-  version: 4.6.1
-  resolution: "node-cron@npm:4.6.1"
-  checksum: 10c0/bbfeba05b9e1fae1c79b9b43d971f5d0774dca64801429a3b48da93399906486f19d7fa89adf2303dfac34001626ab9d76f9161575a0466b656a95a21bbe3b79
+  version: 4.6.2
+  resolution: "node-cron@npm:4.6.2"
+  checksum: 10c0/973cd7a235809c8a88a4e22be3c8e27c3e63551428639849b3054b878b2d56f4598ec0c1e4aa928ba5d9879cf7349287b32a2d0fb2e37af78b05dca9ec736976
   languageName: node
   linkType: hard
 
